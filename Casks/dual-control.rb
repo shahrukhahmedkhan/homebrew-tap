@@ -1,6 +1,6 @@
 cask "dual-control" do
-  version "1.1.6"
-  sha256 "30978a53277be63d73680b9fea3e652fca035a46c5116e10ed46c678e6f5d76b"
+  version "1.1.7"
+  sha256 "ba711e0f7b4f02b4df50fdb919ddf812f9474a269f6b86ada81185fd62854d7f"
 
   url "https://github.com/shahrukhahmedkhan/dual-control/releases/download/v#{version}/DualControl-#{version}.dmg"
   name "Dual Control"
