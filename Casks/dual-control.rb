@@ -1,6 +1,6 @@
 cask "dual-control" do
-  version "1.1.7"
-  sha256 "ba711e0f7b4f02b4df50fdb919ddf812f9474a269f6b86ada81185fd62854d7f"
+  version "1.1.9"
+  sha256 "c04c4e2d594ee8c1b8b0d67b3f5a0d9b8cc9f2b6c93e8696dc6d9142c00b6699"
 
   url "https://github.com/shahrukhahmedkhan/dual-control/releases/download/v#{version}/DualControl-#{version}.dmg"
   name "Dual Control"
@@ -14,7 +14,7 @@ cask "dual-control" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :sonoma
+  depends_on macos: :tahoe
 
   app "DualControl.app"
 
